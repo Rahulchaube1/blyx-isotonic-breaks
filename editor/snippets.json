@@ -1,0 +1,12 @@
+{
+  "isotonic_breaks": {
+    "prefix": "isotonic_breaks",
+    "body": "isotonic_breaks(${1:response}, ${2:tolerance})",
+    "description": "Isotonic Breaks \u00b7 Count adjacent violations of a nondecreasing response curve before monotonic calibration."
+  },
+  "Import isotonic_breaks": {
+    "prefix": "use_isotonic_breaks",
+    "body": "use vendor::isotonic_breaks::isotonic_breaks;",
+    "description": "Import the installed Isotonic Breaks module"
+  }
+}
