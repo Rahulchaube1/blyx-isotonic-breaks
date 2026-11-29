@@ -6,6 +6,9 @@ Count adjacent violations of a nondecreasing response curve before monotonic cal
 
 Learning, forecasting and statistics · library · 0.1.1
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-isotonic-breaks](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-isotonic-breaks.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-isotonic-breaks)
+
 ## Function
 
 ```blyx
